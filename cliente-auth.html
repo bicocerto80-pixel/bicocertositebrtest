@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Cliente | Bico Certo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body style="background: linear-gradient(135deg, var(--background) 0%, #E2E8F0 100%);">
+
+    <!-- Content -->
+    <div class="auth-page">
+        <div class="auth-card">
+            <div style="text-align: center; margin-bottom: 24px;">
+                <a href="index.html" class="nav-logo" style="justify-content: center;">
+                    <img src="logo.jpg" alt="Logo" class="logo-img" onerror="this.style.display='none'">
+                    Bico<span>Certo</span>
+                </a>
+            </div>
+
+            <h2 class="auth-title">Acesse sua conta</h2>
+            <p class="auth-subtitle">Contrate profissionais autônomos de forma rápida e segura.</p>
+
+            <div class="auth-tabs" style="display: flex; margin-bottom: 24px; border-bottom: 2px solid var(--border);">
+                <button type="button" class="auth-tab active" onclick="switchAuthTab('login')" id="tab-login"
+                    style="flex: 1; padding: 12px; font-weight: 600; color: var(--primary); border-bottom: 2px solid var(--primary); margin-bottom: -2px;">Entrar</button>
+                <button type="button" class="auth-tab" onclick="switchAuthTab('register')" id="tab-register"
+                    style="flex: 1; padding: 12px; font-weight: 600; color: var(--text-muted);">Cadastrar-se</button>
+            </div>
+
+            <!-- Formulário de Login -->
+            <form id="login-form" action="cliente.html" method="POST" data-auth="true" data-type="login">
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" class="form-control" placeholder="exemplo@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Senha</label>
+                    <input type="password" id="password" class="form-control" placeholder="••••••••" required>
+                </div>
+
+                <div class="form-group"
+                    style="display: flex; justify-content: space-between; align-items: center; font-size: 0.9rem;">
+                    <label style="display: flex; align-items: center; gap: 8px; margin: 0; font-weight: 500;">
+                        <input type="checkbox"> Lembrar de mim
+                    </label>
+                    <a href="#" style="color: var(--primary); font-weight: 600;">Esqueceu a senha?</a>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-submit"
+                    style="width: 100%; margin-top: 16px;">Entrar</button>
+
+                <div style="margin-top: 32px; text-align: center;">
+                    <a href="prestador-auth.html"
+                        style="font-size: 0.9rem; color: var(--secondary); text-decoration: underline;">Você é
+                        profissional e quer prestar serviços?</a>
+                </div>
+            </form>
+
+            <!-- Formulário de Cadastro -->
+            <form id="register-form" action="cliente.html" method="POST" data-auth="true" data-type="register"
+                style="display: none;">
+                <div class="form-group">
+                    <label for="reg-name">Nome Completo</label>
+                    <input type="text" id="reg-name" class="form-control" placeholder="João Silva" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-email">E-mail</label>
+                    <input type="email" id="reg-email" class="form-control" placeholder="exemplo@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-phone">Telefone / WhatsApp</label>
+                    <input type="tel" id="reg-phone" class="form-control" placeholder="(11) 99999-9999" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-password">Senha</label>
+                    <input type="password" id="reg-password" class="form-control" placeholder="••••••••" required
+                        minlength="6">
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-submit" style="width: 100%; margin-top: 16px;">Criar
+                    Conta</button>
+
+                <div style="margin-top: 32px; text-align: center;">
+                    <a href="prestador-auth.html"
+                        style="font-size: 0.9rem; color: var(--secondary); text-decoration: underline;">Quero me
+                        cadastrar como Profissional</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

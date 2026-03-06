@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bico Certo | Encontre Profissionais Perto de Você</title>
+  <meta name="description"
+    content="Facilitar a contratação rápida e segura de serviços informais locais, com confiança, avaliações e praticidade.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="logo.jpg" alt="Logo" class="logo-img"
+          onerror="this.src='https://ui-avatars.com/api/?name=BC&background=10B981&color=fff'"> Bico<span>Certo</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="cliente.html" class="nav-item">Encontrar Profissionais</a>
+        <a href="como-funciona.html" class="nav-item">Como Funciona</a>
+        <a href="prestador-auth.html" class="btn btn-outline" style="padding: 10px 20px;">Sou Profissional</a>
+        <a href="cliente-auth.html" class="btn btn-primary" style="padding: 10px 20px;">Entrar / Cadastrar</a>
+      </div>
+
+      <button class="mobile-menu-btn">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Encontre o profissional <span>certo</span>, perto de você.</h1>
+      <p>Contrate diaristas, eletricistas, encanadores e muito mais. Plataforma 100% segura, com chat em tempo real e
+        avaliações verificadas.</p>
+
+      <form action="cliente.html" method="GET" class="search-bar">
+        <input type="text" name="servico" class="search-input" placeholder="O que você precisa? (ex: eletricista...)">
+        <div style="width: 1px; background: rgba(255,255,255,0.1); margin: 8px 0;"></div>
+        <input type="text" name="local" class="location-input" placeholder="Sua localização">
+        <button type="submit" class="search-btn"><i class="fa-solid fa-magnifying-glass" style="margin-right: 8px;"></i>
+          Buscar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Categorias Populares -->
+  <section class="categories">
+    <div class="container">
+      <h2 class="section-title">Serviços Mais Buscados</h2>
+      <p class="section-subtitle">Profissionais avaliados e prontos para te atender hoje mesmo.</p>
+
+      <div class="categories-grid">
+        <a href="cliente.html?cat=diarista" class="category-card">
+          <div class="category-icon"><i class="fa-solid fa-broom"></i></div>
+          <p class="category-name">Diarista</p>
+        </a>
+        <a href="cliente.html?cat=eletricista" class="category-card">
+          <div class="category-icon"><i class="fa-solid fa-bolt"></i></div>
+          <p class="category-name">Eletricista</p>
+        </a>
+        <a href="cliente.html?cat=encanador" class="category-card">
+          <div class="category-icon"><i class="fa-solid fa-faucet-drip"></i></div>
+          <p class="category-name">Encanador</p>
+        </a>
+        <a href="cliente.html?cat=pintor" class="category-card">
+          <div class="category-icon"><i class="fa-solid fa-paint-roller"></i></div>
+          <p class="category-name">Pintor</p>
+        </a>
+        <a href="cliente.html?cat=montador" class="category-card">
+          <div class="category-icon"><i class="fa-solid fa-hammer"></i></div>
+          <p class="category-name">Montador</p>
+        </a>
+        <a href="cliente.html?cat=cuidador" class="category-card">
+          <div class="category-icon"><i class="fa-solid fa-hands-holding-child"></i></div>
+          <p class="category-name">Cuidador</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pódio de Profissionais (Ranking System Demo) -->
+  <section class="podium-section">
+    <div class="container">
+      <h2 class="section-title">Profissionais em Destaque</h2>
+      <p class="section-subtitle">Os mais bem avaliados da semana na plataforma.</p>
+
+      <div class="podium-grid">
+        <!-- Rank 2 -->
+        <div class="podium-card rank-2">
+          <div class="rank-badge"><i class="fa-solid fa-medal"></i></div>
+          <img src="https://ui-avatars.com/api/?name=Roberto+Alves&background=94A3B8&color=fff" alt="Roberto"
+            class="podium-img">
+          <h3 class="podium-name">Roberto Alves</h3>
+          <p class="podium-cat">Encanador</p>
+          <div class="pro-rating" style="justify-content: center;">
+            <i class="fa-solid fa-star star"></i> 4.9 (84)
+          </div>
+          <div style="margin-top: 16px;"><span class="badge badge-silver">Plano Jovem</span></div>
+        </div>
+
+        <!-- Rank 1 -->
+        <div class="podium-card rank-1">
+          <div class="rank-badge"><i class="fa-solid fa-trophy"></i></div>
+          <img src="https://ui-avatars.com/api/?name=Mariana+Costa&background=F59E0B&color=fff" alt="Mariana"
+            class="podium-img">
+          <h3 class="podium-name">Mariana Costa</h3>
+          <p class="podium-cat">Diarista Especializada</p>
+          <div class="pro-rating" style="justify-content: center; font-size: 1.1rem;">
+            <i class="fa-solid fa-star star"></i> 5.0 (150+)
+          </div>
+          <div style="margin-top: 16px;"><span class="badge badge-gold">Plano Alfa</span></div>
+        </div>
+
+        <!-- Rank 3 -->
+        <div class="podium-card rank-3">
+          <div class="rank-badge"><i class="fa-solid fa-award"></i></div>
+          <img src="https://ui-avatars.com/api/?name=Carlos+Moura&background=EA580C&color=fff" alt="Carlos"
+            class="podium-img">
+          <h3 class="podium-name">Carlos Moura</h3>
+          <p class="podium-cat">Eletricista</p>
+          <div class="pro-rating" style="justify-content: center;">
+            <i class="fa-solid fa-star star"></i> 4.8 (92)
+          </div>
+          <div style="margin-top: 16px;"><span class="badge badge-bronze">Plano Filhote</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como Funciona Resumo -->
+  <section class="how-it-works">
+    <div class="container">
+      <h2 class="section-title">Como Funciona o Bico Certo</h2>
+      <p class="section-subtitle">Três passos simples para resolver seu problema.</p>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3 class="step-title">Busque pelo serviço</h3>
+          <p class="step-desc">Digite o que você precisa e sua localização para encontrar profissionais próximos a você
+            usando nossos filtros avançados.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3 class="step-title">Compare perfis</h3>
+          <p class="step-desc">Analise fotos, descrições, preços e leia as avaliações verificadas de outros clientes no
+            sistema de ranking.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3 class="step-title">Contrate com segurança</h3>
+          <p class="step-desc">Utilize nosso chat interno em tempo real para combinar os detalhes e fechar negócio de
+            maneira segura e direta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col" style="grid-column: span 1;">
+          <a href="index.html" class="footer-brand">
+            <img src="logo.jpg" alt="Logo" class="logo-img" style="width: 32px; height: 32px;"
+              onerror="this.style.display='none'"> Bico<span>Certo</span>
+          </a>
+          <p class="footer-desc">Facilitando a contratação rápida e segura de serviços informais, conectando quem
+            precisa com quem sabe fazer.</p>
+          <div style="margin-top: 24px; display: flex; gap: 16px;">
+            <a href="#" style="color: #94A3B8; font-size: 1.5rem;"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" style="color: #94A3B8; font-size: 1.5rem;"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" style="color: #94A3B8; font-size: 1.5rem;"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Plataforma</h4>
+          <ul>
+            <li><a href="como-funciona.html">Como Funciona</a></li>
+            <li><a href="sobre.html">Sobre Nós</a></li>
+            <li><a href="cliente.html">Encontrar Profissionais</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Profissionais</h4>
+          <ul>
+            <li><a href="prestador-auth.html">Quero Prestar Serviços</a></li>
+            <li><a href="planos.html">Planos e Preços</a></li>
+            <li><a href="termos.html">Regras do Ranking</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Suporte</h4>
+          <ul>
+            <li><a href="suporte.html">Central de Ajuda</a></li>
+            <li><a href="termos.html">Termos de Uso</a></li>
+            <li><a href="privacidade.html">Política de Privacidade</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2026 Bico Certo Marketplace. Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

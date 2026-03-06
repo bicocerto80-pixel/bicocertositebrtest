@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Perfil | Bico Certo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body style="background-color: var(--background);">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="logo.jpg" alt="Logo" class="logo-img" onerror="this.style.display='none'">
+                Bico<span>Certo</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="cliente.html" class="nav-item">Encontrar Profissionais</a>
+                <a href="como-funciona.html" class="nav-item">Como Funciona</a>
+                <a href="chat.html" class="nav-item">
+                    <i class="fa-regular fa-comment-dots"></i> Mensagens
+                </a>
+            </div>
+
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <div class="container" style="max-width: 800px; padding-top: 40px; padding-bottom: 60px;">
+        <div class="auth-card" style="max-width: 100%; border-top: 5px solid var(--primary); padding: 40px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 32px;">
+                <div>
+                    <h2 class="section-title" style="margin-bottom: 8px; text-align: left;">Editar Perfil</h2>
+                    <p style="color: var(--text-muted);">Mantenha seus dados atualizados para atrair mais confiança.</p>
+                </div>
+                <button class="btn btn-outline" onclick="window.history.back()"><i class="fa-solid fa-arrow-left"></i>
+                    Voltar</button>
+            </div>
+
+            <form id="edit-profile-form">
+
+                <div style="display: flex; gap: 24px; align-items: center; margin-bottom: 32px;">
+                    <img src="https://ui-avatars.com/api/?name=Carregando&background=ccc&color=fff&size=128"
+                        alt="Foto de Perfil" id="profile-preview-img"
+                        style="border-radius: 50%; width: 100px; height: 100px; object-fit: cover; border: 4px solid var(--background); box-shadow: var(--shadow-sm);">
+                    <div>
+                        <label for="profile-photo-url" style="font-weight: 600; display: block; margin-bottom: 8px;">URL
+                            da Foto de Perfil</label>
+                        <input type="url" id="profile-photo-url" class="form-control"
+                            placeholder="https://exemplo.com/sua-foto.jpg">
+                        <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 4px;">Utilize um link direto
+                            para a sua melhor foto.</p>
+                    </div>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                    <div class="form-group">
+                        <label for="profile-name">Nome Completo</label>
+                        <input type="text" id="profile-name" class="form-control" placeholder="Seu Nome" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="profile-phone">Telefone / WhatsApp</label>
+                        <input type="tel" id="profile-phone" class="form-control" placeholder="(11) 99999-9999">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="profile-address">Endereço Principal / Bairro de Atendimento</label>
+                    <input type="text" id="profile-address" class="form-control"
+                        placeholder="Ex: Centro, Rua Augusta...">
+                </div>
+
+                <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 16px;">
+                    <div class="form-group">
+                        <label for="profile-city">Cidade</label>
+                        <input type="text" id="profile-city" class="form-control" placeholder="São Paulo">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="profile-state">Estado (UF)</label>
+                        <select id="profile-state" class="form-control"
+                            style="background-color: var(--input-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px; width: 100%; color: var(--text);">
+                            <option value="">UF</option>
+                            <option value="SP">SP</option>
+                            <option value="RJ">RJ</option>
+                            <option value="MG">MG</option>
+                            <option value="PR">PR</option>
+                            <option value="SC">SC</option>
+                            <option value="RS">RS</option>
+                            <option value="OT">Outros...</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div
+                    style="margin-top: 16px; margin-bottom: 32px; background: rgba(37, 99, 235, 0.05); padding: 16px; border-radius: 8px; border-left: 4px solid var(--primary);">
+                    <p style="font-size: 0.9rem; color: var(--text-muted);"><i class="fa-solid fa-circle-info"
+                            style="color: var(--primary);"></i> <strong>Privacidade:</strong> Suas informações de
+                        contato exatas só são compartilhadas após a contratação de um serviço pelo chat.</p>
+                </div>
+
+                <hr style="border: 0; border-top: 1px solid var(--border); margin: 32px 0;">
+
+                <div class="form-group">
+                    <label for="profile-password">Nova Senha (deixe em branco para não alterar)</label>
+                    <input type="password" id="profile-password" class="form-control" placeholder="••••••••">
+                </div>
+
+                <div style="display: flex; justify-content: flex-end; gap: 16px; margin-top: 32px;">
+                    <button type="button" class="btn btn-outline" onclick="window.history.back()">Cancelar</button>
+                    <button type="submit" class="btn btn-primary btn-submit" style="padding: 12px 32px;"><i
+                            class="fa-solid fa-floppy-disk"></i> Salvar Alterações</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const user = JSON.parse(localStorage.getItem('bico_certo_user'));
+            if (!user) {
+                window.location.href = 'cliente-auth.html';
+                return;
+            }
+
+            // Preenche os dados atuais
+            const inputName = document.getElementById('profile-name');
+            const inputPhoto = document.getElementById('profile-photo-url');
+            const previewPhoto = document.getElementById('profile-preview-img');
+
+            if (user.name) inputName.value = user.name;
+
+            if (user.photo) {
+                inputPhoto.value = user.photo;
+                previewPhoto.src = user.photo;
+            } else {
+                previewPhoto.src = `https://ui-avatars.com/api/?name=${encodeURIComponent(user.name)}&background=10B981&color=fff&size=128`;
+            }
+
+            // Atualiza preview ao digitar URL
+            inputPhoto.addEventListener('input', (e) => {
+                if (e.target.value) {
+                    previewPhoto.src = e.target.value;
+                } else {
+                    previewPhoto.src = `https://ui-avatars.com/api/?name=${encodeURIComponent(user.name)}&background=10B981&color=fff&size=128`;
+                }
+            });
+
+            // Lida com o Save falso de UI
+            document.getElementById('edit-profile-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                const btn = e.target.querySelector('.btn-submit');
+                const originalText = btn.innerHTML;
+
+                btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Salvando...';
+                btn.disabled = true;
+
+                // Simulação da atualização no LocalStorage para demonstração no front
+                setTimeout(() => {
+                    user.name = inputName.value;
+                    user.photo = inputPhoto.value;
+                    localStorage.setItem('bico_certo_user', JSON.stringify(user));
+
+                    btn.innerHTML = '<i class="fa-solid fa-check"></i> Salvo com Sucesso!';
+                    btn.style.backgroundColor = 'var(--success)';
+                    btn.style.borderColor = 'var(--success)';
+
+                    // Atualiza a nav superior visualmente
+                    document.dispatchEvent(new Event('DOMContentLoaded'));
+
+                    setTimeout(() => {
+                        window.location.href = user.type === 'prestador' ? 'prestador-dashboard.html' : 'cliente.html';
+                    }, 1500);
+
+                }, 1000);
+            });
+        });
+    </script>
+</body>
+
+</html>

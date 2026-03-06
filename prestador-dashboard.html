@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Dashboard | Bico Certo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body style="background-color: var(--background);">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="logo.jpg" alt="Logo" class="logo-img" onerror="this.style.display='none'">
+                Bico<span>Certo</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="cliente.html" class="nav-item">Encontrar Profissionais</a>
+                <a href="como-funciona.html" class="nav-item">Como Funciona</a>
+                <a href="chat.html" class="nav-item">
+                    <i class="fa-regular fa-comment-dots"></i> Mensagens
+                </a>
+            </div>
+
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <div class="container dashboard-layout">
+
+        <!-- Sidebar -->
+        <aside class="dash-sidebar">
+            <div class="dash-user">
+                <div style="position: relative; display: inline-block;">
+                    <img src="https://ui-avatars.com/api/?name=Profissional&background=ccc&color=fff" alt="Perfil"
+                        id="dash-user-avatar">
+                    <div
+                        style="position: absolute; bottom: 20px; right: 0; background: var(--success); width: 20px; height: 20px; border-radius: 50%; border: 3px solid white;">
+                    </div>
+                </div>
+                <h3 id="dash-user-name">Profissional</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 12px;" id="dash-user-role">
+                    Prestador de Serviços
+                </p>
+                <span class="badge badge-bronze" id="dash-user-plan"><i class="fa-solid fa-award"></i> Assinatura
+                    Base</span>
+            </div>
+
+            <nav class="dash-nav">
+                <a href="prestador-dashboard.html" class="active"><i class="fa-solid fa-gauge"></i> Visão Geral</a>
+                <a href="#"><i class="fa-solid fa-briefcase"></i> Meus Serviços</a>
+                <a href="chat.html"><i class="fa-regular fa-comment-dots"></i> Mensagens <span
+                        class="unread-badge">3</span></a>
+                <a href="#"><i class="fa-solid fa-star"></i> Avaliações Recebidas</a>
+                <a href="planos.html"><i class="fa-solid fa-arrow-up-right-dots"></i> Fazer Upgrade</a>
+                <a href="perfil.html"><i class="fa-solid fa-gear"></i> Editar Perfil</a>
+            </nav>
+        </aside>
+
+        <!-- Main Panel -->
+        <main>
+            <div class="dash-header"
+                style="margin-bottom: 24px; display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <h2>Bem-vindo de volta!</h2>
+                    <p>Suas estatísticas serão exibidas aqui.</p>
+                </div>
+                <button class="btn btn-primary"><i class="fa-solid fa-plus"></i> Novo Serviço</button>
+            </div>
+
+            <!-- Stats -->
+            <div class="dash-stats">
+                <div class="stat-card">
+                    <div class="stat-icon primary"><i class="fa-solid fa-clipboard-check"></i></div>
+                    <div class="stat-info">
+                        <h4>Serviços Concluídos</h4>
+                        <div class="value">0</div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon info"><i class="fa-solid fa-wallet"></i></div>
+                    <div class="stat-info">
+                        <h4>Faturamento (Mês)</h4>
+                        <div class="value" style="font-size: 1.5rem;">R$ 0,00</div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon accent"><i class="fa-solid fa-star"></i></div>
+                    <div class="stat-info">
+                        <h4>Avaliação Média</h4>
+                        <div class="value">- <span
+                                style="font-size: 0.8rem; font-weight: normal; color: var(--text-muted);">/ 5.0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Requests -->
+            <div class="dash-panel">
+                <div class="panel-title">
+                    <span>Solicitações Recentes</span>
+                    <a href="#" style="font-size: 0.9rem; color: var(--primary); font-weight: 500;">Ver todas</a>
+                </div>
+
+                <div class="request-list">
+                    <div style="text-align: center; padding: 40px; color: var(--text-muted);">
+                        <i class="fa-solid fa-box-open"
+                            style="font-size: 2.5rem; opacity: 0.5; margin-bottom: 16px;"></i>
+                        <p>Nenhuma solicitação de serviço no momento.</p>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

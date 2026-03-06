@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planos para Profissionais | Bico Certo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="logo.jpg" alt="Logo" class="logo-img" onerror="this.style.display='none'">
+                Bico<span>Certo</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="cliente.html" class="nav-item">Encontrar Profissionais</a>
+                <a href="como-funciona.html" class="nav-item">Como Funciona</a>
+                <a href="prestador-auth.html" class="btn btn-outline" style="padding: 10px 20px;">Sou Profissional</a>
+            </div>
+
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section">
+        <div class="container">
+            <div style="text-align: center; max-width: 600px; margin: 0 auto; margin-bottom: 60px;">
+                <h2 class="section-title">Escolha seu plano e comece a lucrar mais</h2>
+                <p class="section-subtitle">Aumente sua visibilidade, receba mais clientes e garanta o selo de confiança
+                    Bico Certo no seu perfil.</p>
+            </div>
+
+            <div class="pricing-grid">
+
+                <!-- Plano Filhote / Bronze -->
+                <div class="pricing-card">
+                    <div class="plan-icon" style="color: #CD7F32;"><i class="fa-solid fa-award"></i></div>
+                    <h3 class="plan-name">Plano Filhote</h3>
+                    <span class="badge badge-bronze" style="margin-bottom: 24px;">Selo Bronze</span>
+                    <div class="plan-price">Grátis<span>/mês</span></div>
+
+                    <ul class="plan-features">
+                        <li><i class="fa-regular fa-circle-check"></i> Perfil básico na plataforma</li>
+                        <li><i class="fa-regular fa-circle-check"></i> Acesso aos clientes locais</li>
+                        <li><i class="fa-regular fa-circle-check"></i> Chat em tempo real</li>
+                        <li><i class="fa-regular fa-circle-check"></i> Limite de 3 contatos por semana</li>
+                        <li style="color: var(--text-muted); opacity: 0.5;"><i class="fa-solid fa-xmark"></i> Sem selo
+                            de destaque nas buscas</li>
+                    </ul>
+
+                    <button class="btn btn-outline" style="width: 100%;">Começar Grátis</button>
+                </div>
+
+                <!-- Plano Alfa / Ouro (Destacado) -->
+                <div class="pricing-card premium">
+                    <div class="premium-badge">MAIS POPULAR</div>
+                    <div class="plan-icon" style="color: #F59E0B;"><i class="fa-solid fa-crown"></i></div>
+                    <h3 class="plan-name">Plano Alfa</h3>
+                    <span class="badge badge-gold" style="margin-bottom: 24px;">Selo Ouro</span>
+                    <div class="plan-price">R$ 44,99<span>/mês</span></div>
+
+                    <ul class="plan-features">
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent);"></i> Perfil em 1º lugar
+                            nas buscas locais</li>
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent);"></i> Selo de Confiança
+                            Ouro (Mais credibilidade)</li>
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent);"></i> Contatos e orçamentos
+                            ilimitados</li>
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent);"></i> Suporte 24h
+                            prioritário</li>
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent);"></i> Relatório de
+                            visualizações e ganhos</li>
+                    </ul>
+
+                    <button class="btn btn-accent" style="width: 100%;">Quero ser Alfa</button>
+                    <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 16px;">Cancele a qualquer
+                        momento. Sem fidelidade.</p>
+                </div>
+
+                <!-- Plano Jovem / Prata -->
+                <div class="pricing-card">
+                    <div class="plan-icon" style="color: #94A3B8;"><i class="fa-solid fa-medal"></i></div>
+                    <h3 class="plan-name">Plano Jovem</h3>
+                    <span class="badge badge-silver" style="margin-bottom: 24px;">Selo Prata</span>
+                    <div class="plan-price">R$ 29,90<span>/mês</span></div>
+
+                    <ul class="plan-features">
+                        <li><i class="fa-regular fa-circle-check"></i> Perfil com maior ranqueamento</li>
+                        <li><i class="fa-regular fa-circle-check"></i> Sem limite de orçamentos</li>
+                        <li><i class="fa-regular fa-circle-check"></i> Selo de Profissional Verificado</li>
+                        <li><i class="fa-regular fa-circle-check"></i> Avaliações em destaque no perfil</li>
+                        <li style="color: var(--text-muted); opacity: 0.5;"><i class="fa-solid fa-xmark"></i> Não
+                            aparece no Top 3 do pódio</li>
+                    </ul>
+
+                    <button class="btn btn-outline" style="width: 100%; border-color: #94A3B8; color: #475569;">Assinar
+                        Prata</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensagens | Bico Certo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body style="background-color: var(--background);">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="logo.jpg" alt="Logo" class="logo-img" onerror="this.style.display='none'">
+                Bico<span>Certo</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="cliente.html" class="nav-item">Encontrar Profissionais</a>
+                <a href="prestador-dashboard.html" class="nav-item">Meu Dashboard</a>
+            </div>
+
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Chat Interface -->
+        <div class="chat-container">
+
+            <!-- Sidebar / Contacts List -->
+            <aside class="chat-sidebar">
+                <div class="chat-sidebar-header">
+                    <h3 style="font-size: 1.2rem; color: var(--secondary);">Conversas</h3>
+                    <div class="search-bar"
+                        style="margin-top: 16px; width: 100%; border-radius: 8px; padding: 4px; box-shadow: none; border: 1px solid var(--border);">
+                        <input type="text" placeholder="Buscar..."
+                            style="width: 100%; border: none; padding: 8px 12px; font-size: 0.9rem; background: transparent; outline: none;">
+                    </div>
+                </div>
+
+                <div class="chat-list">
+                    <!-- Populated by app.js -->
+                </div>
+            </aside>
+
+            <!-- Main Chat Area -->
+            <main class="chat-main">
+                <header class="chat-header">
+                    <div class="chat-user-info" style="display: none;" id="chat-active-header">
+                        <button class="btn btn-outline" style="padding: 6px 10px; display: none;" id="back-to-chats"><i
+                                class="fa-solid fa-arrow-left"></i></button>
+                        <div style="position: relative;">
+                            <img src="" alt="User" id="chat-active-avatar">
+                            <div class="online-indicator"></div>
+                        </div>
+                        <div class="chat-user-details">
+                            <h4 id="chat-active-name">Nome do Usuário</h4>
+                            <p>Online <span style="color: var(--text-muted); font-size: 0.8rem; margin-left: 8px;"
+                                    id="chat-active-role"></span></p>
+                        </div>
+                    </div>
+                    <div class="chat-user-info" id="chat-empty-header">
+                        <h4 style="color: var(--text-muted);">Selecione uma conversa para começar</h4>
+                    </div>
+                    <div style="display: flex; gap: 16px;">
+                        <button class="btn btn-outline" style="border: none; padding: 8px; font-size: 1.2rem;"><i
+                                class="fa-solid fa-phone"></i></button>
+                        <button class="btn btn-outline" style="border: none; padding: 8px; font-size: 1.2rem;"><i
+                                class="fa-solid fa-video"></i></button>
+                        <button class="btn btn-outline" style="border: none; padding: 8px; font-size: 1.2rem;"><i
+                                class="fa-solid fa-ellipsis-vertical"></i></button>
+                    </div>
+                </header>
+
+                <div class="chat-messages">
+                    <div
+                        style="display: flex; height: 100%; align-items: center; justify-content: center; flex-direction: column; color: var(--text-muted);">
+                        <i class="fa-regular fa-comments"
+                            style="font-size: 3rem; margin-bottom: 16px; opacity: 0.5;"></i>
+                        <p>Nenhuma mensagem selecionada.</p>
+                    </div>
+                </div>
+
+                <div class="chat-input">
+                    <button class="btn btn-outline"
+                        style="border: none; font-size: 1.2rem; margin-right: 8px; color: var(--text-muted);"><i
+                            class="fa-solid fa-paperclip"></i></button>
+                    <input type="text" placeholder="Digite uma mensagem..." autofocus>
+                    <button class="btn-send"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </main>
+
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        // Mobile responsive handler for chat logic (hide/show panels)
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.innerWidth <= 768) {
+                const chatMain = document.querySelector('.chat-main');
+                const chatSidebar = document.querySelector('.chat-sidebar');
+                const backBtn = document.getElementById('back-to-chats');
+                const contacts = document.querySelectorAll('.chat-contact');
+
+                chatMain.classList.remove('active');
+                chatSidebar.classList.add('active');
+                backBtn.style.display = 'block';
+
+                // Use event delegation for dynamically added contacts from app.js
+                document.querySelector('.chat-list').addEventListener('click', (e) => {
+                    if (e.target.closest('.chat-contact')) {
+                        chatSidebar.classList.remove('active');
+                        chatMain.classList.add('active');
+                    }
+                });
+
+                backBtn.addEventListener('click', () => {
+                    chatMain.classList.remove('active');
+                    chatSidebar.classList.add('active');
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

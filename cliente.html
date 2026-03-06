@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar Profissionais | Bico Certo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="logo.jpg" alt="Logo" class="logo-img" onerror="this.style.display='none'">
+                Bico<span>Certo</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="cliente.html" class="nav-item">Encontrar Profissionais</a>
+                <a href="como-funciona.html" class="nav-item">Como Funciona</a>
+                <a href="prestador-auth.html" class="btn btn-outline" style="padding: 10px 20px;">Sou Profissional</a>
+                <a href="cliente-auth.html" class="btn btn-primary" style="padding: 10px 20px;">Entrar / Cadastrar</a>
+            </div>
+
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <div class="container page-layout">
+        <!-- Sidebar / Filters -->
+        <aside class="sidebar">
+            <div class="filter-box">
+                <h2 class="filter-title"><i class="fa-solid fa-sliders"></i> Filtros de Busca</h2>
+
+                <form id="filter-form">
+                    <div class="filter-group">
+                        <label>Categoria</label>
+                        <select class="filter-select" id="cat-filter">
+                            <option value="">Todas as categorias</option>
+                            <option value="diarista">Diarista</option>
+                            <option value="eletricista">Eletricista</option>
+                            <option value="encanador">Encanador</option>
+                            <option value="pintor">Pintor</option>
+                            <option value="montador">Montador de Móveis</option>
+                            <option value="cuidador">Cuidador</option>
+                            <option value="frete">Frete / Mudança</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Localização</label>
+                        <input type="text" class="filter-input" placeholder="Bairro, CEP ou Cidade">
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Avaliação (Mínima)</label>
+                        <select class="filter-select">
+                            <option value="0">Qualquer</option>
+                            <option value="4.5">4.5 ou mais estrelas</option>
+                            <option value="4.0">4.0 ou mais estrelas</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Selo / Ranking</label>
+                        <select class="filter-select">
+                            <option value="todos">Todos os planos</option>
+                            <option value="alfa">Ouro (Alfa)</option>
+                            <option value="jovem">Prata (Jovem)</option>
+                            <option value="filhote">Bronze (Filhote)</option>
+                        </select>
+                    </div>
+
+                    <button type="button" class="btn btn-primary" style="width: 100%;"
+                        onclick="filterProfessionals()">Aplicar Filtros</button>
+                </form>
+            </div>
+        </aside>
+
+        <!-- Main Content / Pro Grid -->
+        <main class="main-content">
+            <div class="search-header">
+                <div>
+                    <h1 style="font-size: 2rem;">Profissionais Disponíveis</h1>
+                    <p>Encontramos mais de 100 profissionais perto de você.</p>
+                </div>
+                <div style="display: flex; gap: 10px; align-items: center;">
+                    <label style="color: var(--text-muted); font-size: 0.9rem;">Ordenar por</label>
+                    <select class="filter-select" style="width: auto; padding: 8px 16px;">
+                        <option>Maior Relevância (Plano Alfa)</option>
+                        <option>Melhor Avaliados</option>
+                        <option>Mais Próximos</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="pro-grid">
+                <!-- Vazio: População feita dinamicamente através do app.js / API -->
+            </div>
+
+            <!-- Pagination -->
+            <div style="margin-top: 40px; display: flex; justify-content: center; gap: 8px;">
+                <button class="btn btn-outline" style="padding: 8px 16px; min-width: 40px;">&laquo;</button>
+                <button class="btn btn-primary" style="padding: 8px 16px; min-width: 40px;">1</button>
+                <button class="btn btn-outline" style="padding: 8px 16px; min-width: 40px;">2</button>
+                <button class="btn btn-outline" style="padding: 8px 16px; min-width: 40px;">3</button>
+                <button class="btn btn-outline" style="padding: 8px 16px; min-width: 40px;">&raquo;</button>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

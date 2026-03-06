@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suporte | Bico Certo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body style="background: var(--background);">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="logo.jpg" alt="Logo" class="logo-img" onerror="this.style.display='none'">
+                Bico<span>Certo</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="cliente.html" class="nav-item">Encontrar Profissionais</a>
+                <a href="como-funciona.html" class="nav-item">Como Funciona</a>
+            </div>
+
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <div class="container" style="max-width: 800px; padding: 60px 24px;">
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h1 style="font-size: 2.5rem; margin-bottom: 16px;">Como podemos ajudar?</h1>
+            <p style="color: var(--text-muted); font-size: 1.1rem;">A equipe Bico Certo está pronta para responder suas
+                dúvidas sobre contas, problemas de pagamento ou denúncias.</p>
+        </div>
+
+        <div
+            style="background: var(--surface); padding: 40px; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); border: 1px solid var(--border);">
+            <form style="display: flex; flex-direction: column; gap: 24px;">
+                <div class="form-group" style="margin: 0;">
+                    <label>Seu Nome</label>
+                    <input type="text" class="form-control" placeholder="João Silva">
+                </div>
+
+                <div class="form-group" style="margin: 0;">
+                    <label>Email da Conta</label>
+                    <input type="email" class="form-control" placeholder="joao@email.com">
+                </div>
+
+                <div class="form-group" style="margin: 0;">
+                    <label>Motivo do Contato</label>
+                    <select class="filter-select">
+                        <option>Assinaturas e Pagamentos</option>
+                        <option>Denunciar Perfil / Spam / Falso</option>
+                        <option>Dúvida sobre Serviço e Contrato</option>
+                        <option>Outros</option>
+                    </select>
+                </div>
+
+                <div class="form-group" style="margin: 0;">
+                    <label>Mensagem</label>
+                    <textarea class="form-control" rows="5" placeholder="Detalhe como podemos ajudá-lo..."></textarea>
+                </div>
+
+                <button type="button" onclick="alert('Mensagem enviada com sucesso!')" class="btn btn-primary"
+                    style="padding: 16px;">Enviar Mensagem ao Suporte</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
